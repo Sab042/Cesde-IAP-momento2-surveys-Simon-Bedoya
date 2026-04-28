@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctenos</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <h1>Formulario de Contacto</h1>
+
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="survey.html">Encuesta</a>
+      <a href="contact-us.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="contenido">
+    <section class="formulario">
+      <h2>Contáctenos</h2>
+
+      <form>
+        <article class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </article>
+
+        <article class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" required>
+        </article>
+
+        <article class="campo">
+          <p>Tipo de usuario</p>
+
+          <input type="radio" id="estudiante" name="tipo" value="estudiante">
+          <label for="estudiante">Estudiante</label>
+
+          <input type="radio" id="docente" name="tipo" value="docente">
+          <label for="docente">Docente</label>
+        </article>
+
+        <article class="campo">
+          <p>Temas de interés</p>
+
+          <input type="checkbox" id="programacion" name="interes" value="programacion">
+          <label for="programacion">Programación</label>
+
+          <input type="checkbox" id="github" name="interes" value="github">
+          <label for="github">GitHub</label>
+
+          <input type="checkbox" id="ia" name="interes" value="ia">
+          <label for="ia">Inteligencia Artificial</label>
+        </article>
+
+        <article class="campo">
+          <label for="motivo">Motivo del contacto</label>
+          <select id="motivo" name="motivo">
+            <option value="duda">Duda</option>
+            <option value="sugerencia">Sugerencia</option>
+            <option value="soporte">Soporte</option>
+          </select>
+        </article>
+
+        <article class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+        </article>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
